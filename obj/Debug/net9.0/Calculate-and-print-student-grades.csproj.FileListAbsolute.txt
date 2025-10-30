@@ -1,0 +1,14 @@
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\bin\Debug\net9.0\Calculate-and-print-student-grades.exe
+C:\Users\Houst\Projects\Calculate-and-print-student-grades\bin\Debug\net9.0\Calculate-and-print-student-grades.deps.json
+C:\Users\Houst\Projects\Calculate-and-print-student-grades\bin\Debug\net9.0\Calculate-and-print-student-grades.runtimeconfig.json
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\bin\Debug\net9.0\Calculate-and-print-student-grades.dll
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\bin\Debug\net9.0\Calculate-and-print-student-grades.pdb
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.AssemblyInfoInputs.cache
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.AssemblyInfo.cs
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.csproj.CoreCompileInputs.cache
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.dll
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\refint\Calculate-and-print-student-grades.dll
+c:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.pdb
+C:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\Calculate-and-print-student-grades.genruntimeconfig.cache
+C:\Users\Houst\Projects\Calculate-and-print-student-grades\obj\Debug\net9.0\ref\Calculate-and-print-student-grades.dll
